@@ -1,0 +1,17 @@
+---
+description: NEXIVO project decisions, brand, and landing constraints
+alwaysApply: true
+---
+
+# NEXIVO
+
+- Brand: **NEXIVO** (LLC, Georgia). Read `PLAN.md` and `AGENTS.md` before large changes.
+- Always suggest short, concrete improvements in replies.
+- Languages: Georgian → English → Russian; default UI language is Georgian.
+- Primary CTA: Facebook Messenger (placeholders until real `m.me` exists). Secondary: WhatsApp. Not X for leads. Telegram only niche.
+- Niches priority: e-com/delivery → tourism → real estate → Telegram/edtech → clinics. No gambling/iGaming.
+- Design: tech minimalism; NEXIVO dominates hero; single-screen composition; orbital icon hub (CW + icon spin + pulsing core); details only on hover/click. Avoid purple gradients, cream+terracotta, broadsheet, neon glow, hero cards.
+- No “Who we are” / lower marketing sections unless user asks to restore them.
+- Landing shows ~5 niche icons; full 11 use cases stay internal (`gr.txt`) unless user asks for a full page.
+- Do not publish partner passport/personal IDs from NAPR extract on the site.
+---
